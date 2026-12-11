@@ -1,0 +1,61 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact me for projects and opportunities.">
+    <title>Contact Me | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <h2 class="logo">MyPortfolio</h2>
+
+        <div class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <div class="nav-actions">
+            <button id="themeToggle" aria-label="Toggle dark mode">🌙</button>
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu">☰</button>
+        </div>
+    </nav>
+</header>
+
+<main>
+    <section class="section contact-section">
+        <p class="tagline">LET'S CONNECT</p>
+        <h1 class="section-title">Contact Me</h1>
+
+        <div class="contact-card">
+            <form id="contactForm">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" placeholder="Enter your name" required>
+
+                <label for="email">Your Email</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+
+                <label for="message">Your Message</label>
+                <textarea id="message" rows="5" placeholder="Write your message" required></textarea>
+
+                <button type="submit" class="btn">Send Message</button>
+
+                <p id="formStatus" role="status" aria-live="polite"></p>
+            </form>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 Your Name. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+```
